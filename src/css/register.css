@@ -1,0 +1,223 @@
+
+.modal-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 1000vw;
+	height: 100vh;
+	background-color: rgba(0, 0, 0, 0.5); /* fondo oscuro semi-transparente */
+	display: none;
+	justify-content: center;
+	align-items: center;
+	z-index: 9998; /* encima de todo */
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+
+
+#content main .register-user {
+    position: fixed;          /* Fijo en pantalla */
+    top: 50%;                /* Centrado vertical */
+    left: 50%;               /* Centrado horizontal */
+    transform: translate(-50%, -50%); /* Ajuste perfecto centrado */
+    
+    display: flex;
+    flex-wrap: wrap;
+    grid-gap: 24px;
+    margin: 0;               /* Sin margen para modal */
+    width: 60vw;             /* Ancho responsivo */
+    max-width: 550px;
+    max-height: 90vh;        /* Altura máxima para scroll */
+    color: var(--2);
+	background: var(--5);
+    border-radius: 8px;
+    overflow-y: auto;        /* Scroll vertical si hace falta */
+
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+
+}
+
+
+
+#content main .register-user {
+  
+}
+
+
+
+
+@media screen and (max-width: 576px) {
+
+#content main .register-user {
+
+    width: 90vw;             /* Ancho responsivo */
+
+}
+}
+
+
+#content main .register-user > div {
+	border-radius: 20px;
+	background: var(--5);
+	padding: 24px;
+	overflow-x: auto;
+}
+#content main .register-user h1 {
+	display: flex;
+	align-items: center;
+	grid-gap: 16px;
+	margin-bottom: 24px;
+     font-size: 25px;
+}
+
+#content main .register-user .mb-3 {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+#content main .register-user .mb-3 label {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    font-size: 15px;
+    width: 500px;
+}
+
+#content main .register-user .mb-3 input {
+ 
+    color: var(#000000);
+    border-radius: 6px; /* Borde redondeado */
+    border: 1px solid #ccc; /* Borde ligero opcional */
+    padding: 10px; /* Espaciado interno */
+    outline: none; /* Quitar borde azul al seleccionar */
+    background-color: #fff; /* Fondo blanco (puedes cambiarlo) */
+    width: 100%;
+}
+
+#content main .register-user select {
+    color: var(#000000);
+    border-radius: 6px; /* Borde redondeado */
+    border: 1px solid #ccc; /* Borde ligero opcional */
+    padding: 10px; /* Espaciado interno */
+    outline: none; /* Quitar borde azul al seleccionar */
+    background-color: #fff; /* Fondo blanco (puedes cambiarlo) */
+    appearance: none; /* Quitar estilo por defecto en algunos navegadores */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    cursor: pointer;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#content main .register-user select:focus {
+    border-color: var(--2);
+    box-shadow: 0 0 0 0.25rem rgba(0, 0, 0, 0.25);
+    outline: none;
+}
+/* Estilo base del botón */
+#content main .register-user .btn {
+	font-size: 12px;
+	padding: 6px 18px;
+	color: var(--light);
+	border-radius: 20px;
+	font-weight: 600;
+	text-transform: uppercase;
+	border: none;
+	cursor: pointer;
+	transition: background 0.3s ease, transform 0.2s ease;
+	display: inline-block;
+}
+
+
+/* Botón Actualizar */
+#content main .register-user .btn.update {
+	background: var(--10);
+    color: var(--5);
+}
+
+
+.input-password {
+  position: relative;
+  width: 100%;
+}
+
+
+
+.input-password button {
+  position: absolute;
+  top: 75%;
+  right: 20px;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #000000;
+  cursor: pointer;
+  font-size: 0.9em;
+}
+
+.image-box {
+    width: 120px;
+    height: 120px;
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.image-box input[type="file"] {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.image-scroll-container {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 10px 0;
+}
+
+
+#cropperModal .btn {
+    background: #ccc;
+    padding: 8px 15px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+#cropperModal {
+    align-items: center;
+    justify-content: center;
+    background: rgba(0,0,0,0.7);
+}
+
+#cropperModal .register-user {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    position: relative;
+    z-index: 10000;
+}

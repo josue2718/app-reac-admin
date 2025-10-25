@@ -1,0 +1,455 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* x > x */
+
+a {
+	text-decoration: none;
+}
+
+li {
+	list-style: none;
+}
+/* colores */
+:root {
+    --poppins: 'Poppins', sans-serif;
+    --lato: 'Lato', sans-serif;
+
+  --primary-color: #d99c2b;       /* Naranja / salsa de hamburguesa */
+  --primary-color-dark: #B03A1A;  /* Naranja oscuro / grill */
+  --secondary-color: #FFD166;     /* Amarillo queso / mostaza */
+  --text-dark: #3E2C1C;           /* Marrón oscuro / pan tostado */
+  --white: #ffffff;
+  --max-width: 1200px;
+  --background-slider: #FCECD7;   /* Fondo crema claro */
+
+    --10: #1A1A1A; /* Naranja oscuro - editar */
+    --11: #E42018; /* Rojo intenso - eliminar */
+
+    /* Verde de contraste para estados activos */
+    --12: #27AE60; /* Verde más oscuro */
+
+}
+ 
+
+html {
+	overflow-x: hidden;
+}
+
+body.dark {
+    /* Mantiene tipografías */
+    --poppins: 'Poppins', sans-serif;
+    --lato: 'Lato', sans-serif;
+
+    /* Amarillo - Naranjas (ligeramente más oscuros para modo oscuro) */
+
+    --2: #1A1A1A; /* Naranja oscuro → casi negro con tono cálido */
+
+
+    /* Tonos claros para texto y fondo */
+    --5: #ffffff; /* Fondo principal oscuro */
+    --6: #000000; /* Fondo secundario más suave */
+
+
+}
+
+
+body {
+	background: var(--6);
+	overflow-x: hidden;
+}
+
+/* CONTENT */
+#content {
+	position: relative;
+	width: calc(100% - 280px);
+	left: 280px;
+	transition: .3s ease;
+}
+#sidebar.hide ~ #content {
+	width: calc(100% - 60px);
+	left: 60px;
+}
+
+
+/* CONTENT */
+#content {
+	position: relative;
+	width: calc(100% - 280px);
+	left: 280px;
+	transition: .3s ease;
+}
+#sidebar.hide ~ #content {
+	width: calc(100% - 60px);
+	left: 60px;
+}
+
+/* contenido */
+
+
+.bx-menu
+{
+	color: var(--5);
+}
+
+
+/* MAIN */
+#content main {
+	width: 100%;
+	padding: 36px 24px;
+	font-family: var(--poppins);
+	max-height: calc(100vh - 56px);
+	overflow-y: auto;
+}
+#content main .head-title {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	grid-gap: 16px;
+	flex-wrap: wrap;
+}
+#content main .head-title .left h1 {
+	font-size: 36px;
+	font-weight: 600;
+	margin-bottom: 10px;
+	color: var(--10);
+}
+#content main .head-title .left .breadcrumb {
+	display: flex;
+	align-items: center;
+	grid-gap: 16px;
+}
+#content main .head-title .left .breadcrumb li {
+	color: var(--2);
+}
+#content main .head-title .left .breadcrumb li a {
+	color: var(--1);
+	pointer-events: none;
+}
+#content main .head-title .left .breadcrumb li a.active {
+	color: var(--1);
+	pointer-events: unset;
+}
+#content main .head-title .btn .active {
+	height: 36px;
+	padding: 0 16px;
+	border-radius: 36px;
+	background: var(--1);
+	color: var(--5);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	grid-gap: 10px;
+	font-weight: 500;
+}
+#content main .head-title  .create {
+	height: 36px;
+	padding: 0 16px;
+	border-radius: 36px;
+	background: var(--primary-color-dark);
+	color: var(--5);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	grid-gap: 10px;
+	font-weight: 500;
+}
+
+
+/* fin main */
+
+/* box info */
+#content main .box-info {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	grid-gap: 24px;
+	margin-top: 36px;
+}
+#content main .box-info li {
+	padding: 24px;
+	background: var(--10);
+	border-radius: 20px;
+	display: flex;
+	align-items: center;
+	grid-gap: 24px;
+}
+#content main .box-info li .bx {
+	width: 80px;
+	height: 80px;
+	border-radius: 10px;
+	font-size: 36px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+#content main .box-info li:nth-child(1) .bx {
+	background: var(--5);
+	color: var(--10);
+}
+#content main .box-info li:nth-child(2) .bx {
+	background: var(--5);
+	color: var(--50);
+}
+#content main .box-info li:nth-child(3) .bx {
+	background: var(--5);
+	color: var(--10);
+}
+#content main .box-info li .text h3 {
+	font-size: 24px;
+	font-weight: 600;
+	color: var(--5);
+}
+#content main .box-info li .text p {
+	color: var(--5);	
+}
+
+
+/* Tabla data */
+
+
+
+/* Tabla data */
+
+
+
+/* MAIN */
+/* CONTENT */
+/* Hover fila */
+
+/* Hover fila */
+
+
+
+
+
+@media screen and (max-width: 768px) {
+	#sidebar {
+		width: 200px;
+	}
+
+	#content {
+		width: calc(100% - 60px);
+		left: 200px;
+	}
+
+	#content nav .nav-link {
+		display: none;
+	}
+}
+
+
+
+
+
+
+@media screen and (max-width: 576px) {
+	#content nav form .form-input input {
+		display: none;
+	}
+
+	#content nav form .form-input button {
+		width: auto;
+		height: auto;
+		background: transparent;
+		border-radius: none;
+		color: var(--dark);
+	}
+
+	#content nav form.show .form-input input {
+		display: block;
+		width: 100%;
+	}
+	#content nav form.show .form-input button {
+		width: 36px;
+		height: 100%;
+		border-radius: 0 36px 36px 0;
+		color: var(--light);
+		background: var(--red);
+	}
+
+	#content nav form.show ~ .notification,
+	#content nav form.show ~ .profile {
+		display: none;
+	}
+
+	#content main .box-info {
+		grid-template-columns: 1fr;
+	}
+
+	#content main .table-data .head {
+		min-width: 420px;
+	}
+	#content main .table-data .order table {
+		min-width: 420px;
+	}
+	#content main .table-data .todo .todo-list {
+		min-width: 420px;
+	}
+}
+
+
+.row {
+  --bs-gutter-x: 1.5rem;
+  --bs-gutter-y: 0;
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: calc(-1 * var(--bs-gutter-y));
+  margin-right: calc(-0.5 * var(--bs-gutter-x));
+  margin-left: calc(-0.5 * var(--bs-gutter-x));
+}
+
+
+
+
+
+
+
+
+#content main .head-title .btn.active {
+	height: 36px;
+	padding: 0 16px;
+	border-radius: 6px;
+	background: var(--1);
+	color: var(--5);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	grid-gap: 10px;
+	font-weight: 500;
+
+	font-size: 12px;
+	padding: 6px 18px;
+	font-weight: 600;
+	text-transform: uppercase;
+	border: none;
+	cursor: pointer;
+	transition: background 0.3s ease, transform 0.2s ease;
+	display: inline-block;
+}
+
+
+#content main .head-title .btn.inactive {
+	height: 36px;
+	padding: 0 16px;
+	border-radius: 6px;
+	background: var(--11);
+	color: var(--5);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	grid-gap: 10px;
+	font-weight: 500;
+
+	font-size: 12px;
+	padding: 6px 18px;
+	color: var(--light);
+	font-weight: 600;
+	text-transform: uppercase;
+	border: none;
+	cursor: pointer;
+	transition: background 0.3s ease, transform 0.2s ease;
+	display: inline-block;
+}
+
+
+
+
+ .toast {
+	position: fixed;
+	bottom: 30px;
+	right: 30px;
+	font-family: var(--lato);
+	
+	color: var(--5);
+	padding: 16px 24px;
+	border-radius: 8px;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 0.5s ease, transform 0.5s ease;
+	z-index: 9999;
+}
+
+.toast.show {
+	opacity: 1;
+	transform: translateY(-20px);
+	pointer-events: auto;
+	background-color: var(--10);
+}
+
+.toast.show.error {
+	opacity: 1;
+	transform: translateY(-20px);
+	pointer-events: auto;
+	background-color: var(--11);
+}
+
+
+/* Modal confirmación */
+.modal {
+	display: none;
+	position: fixed;
+	z-index: 10000;
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0, 0, 0, 0.5);
+	font-family: var(--lato);
+}
+
+.modal-content {
+	background: var(--10);
+	padding: 20px;
+	border-radius: 10px;
+	width: 300px;
+	margin: 20% auto;
+	text-align: center;
+	color : var(--5)
+}
+.modal-buttons {
+    display: flex;               /* acomoda los botones en fila */
+    justify-content: center;     /* centra los botones horizontalmente */
+    align-items: center;         /* centra verticalmente */
+    gap: 36px;                   /* separa cada botón del siguiente */
+    margin-top: 16px;            /* separa todo el grupo de botones del texto de arriba */
+}
+
+
+.modal-buttons .btn {
+    height: 36px;
+    padding: 0 19px;
+    border-radius: 6px;
+    background: var(--11); /* fondo principal, puedes cambiarlo */
+    color: var(--10);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: none;
+	gap: 15px; /* separa los botones entre sí */
+    margin-top: 16px; /* separa todo el grupo de botones del texto de arriba */
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hover / interacción */
+.modal-buttons .btn:hover {
+    background: var(--10); /* color ligeramente más oscuro al pasar el mouse */
+    transform: translateY(-1px);
+}
+
+/* Botones activos/inactivos opcionales */
+.modal-buttons .btn.active {
+    background-color: var(--5);
+}
+
+.modal-buttons .btn.inactive {
+    background-color: var(--11);
+}

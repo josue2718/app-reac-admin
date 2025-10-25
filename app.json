@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "title": "Espresso",
+    "price": 2.50,
+    "description": "Café intenso y concentrado preparado con granos 100% arábica recién molidos.",
+    "category": "Café",
+    "active": false,
+    "image": "../public/img/cafe1.png",
+    "rating": {
+      "rate": 4.8,
+      "count": 1500
+    }
+  },
+  {
+    "id": 2,
+    "title": "Cappuccino",
+    "price": 3.20,
+    "description": "Mezcla perfecta de espresso, leche vaporizada y espuma cremosa.",
+    "category": "Café",
+    "active": true,
+    "image": "../public/img/cafe2.png",
+    "rating": {
+      "rate": 4.7,
+      "count": 1250
+    }
+  },
+  {
+    "id": 3,
+    "title": "Latte Vainilla",
+    "price": 3.80,
+    "description": "Suave café latte con un toque dulce de vainilla natural.",
+    "category": "Café Especial",
+    "active": true,
+    "image": "../public/img/cafe3.png",
+    "rating": {
+      "rate": 4.6,
+      "count": 980
+    }
+  },
+  {
+    "id": 4,
+    "title": "Mocha",
+    "price": 4.00,
+    "description": "Deliciosa combinación de café, chocolate y leche vaporizada, coronado con crema batida.",
+    "category": "Café Especial",
+    "active": false,
+    "image": "../public/img/cafe1.png",
+    "rating": {
+      "rate": 4.9,
+      "count": 1400
+    }
+  },
+  {
+    "id": 5,
+    "title": "Café Americano",
+    "price": 2.00,
+    "description": "Clásico café negro con sabor intenso y cuerpo ligero.",
+    "category": "Café",
+    "active": true,
+    "image": "../public/img/cafe2.png",
+    "rating": {
+      "rate": 4.3,
+      "count": 1100
+    }
+  },
+  {
+    "id": 6,
+    "title": "Frapuccino Caramelo",
+    "price": 4.50,
+    "description": "Bebida fría a base de café, hielo triturado y salsa de caramelo.",
+    "category": "Bebida Fría",
+    "active": false,
+    "image": "../public/img/cafe1.png",
+    "rating": {
+      "rate": 4.7,
+      "count": 890
+    }
+  },
+  {
+    "id": 7,
+    "title": "Macchiato",
+    "price": 3.00,
+    "description": "Espresso coronado con una ligera capa de espuma de leche.",
+    "category": "Café",
+    "active": false,
+    "image": "../public/img/cafe3.png",
+    "rating": {
+      "rate": 4.5,
+      "count": 760
+    }
+  },
+  {
+    "id": 8,
+    "title": "Flat White",
+    "price": 3.70,
+    "description": "Bebida cremosa a base de espresso y microespuma de leche.",
+    "category": "Café Especial",
+    "active": false,
+    "image": "../public/img/cafe2.png",
+    "rating": {
+      "rate": 4.8,
+      "count": 600
+    }
+  },
+  {
+    "id": 9,
+    "title": "Chocolate Caliente",
+    "price": 3.10,
+    "description": "Bebida espesa y dulce de cacao con leche vaporizada.",
+    "category": "Bebida Caliente",
+    "active": true,
+    "image": "../public/img/cafe3.png",
+    "rating": {
+      "rate": 4.4,
+      "count": 870
+    }
+  },
+  {
+    "id": 10,
+    "title": "Té Chai Latte",
+    "price": 3.60,
+    "description": "Infusión especiada de té negro, canela, jengibre y leche cremosa.",
+    "category": "Bebida Especial",
+    "active": true,
+    "image": "../public/img/cafe1.png",
+    "rating": {
+      "rate": 4.6,
+      "count": 720
+    }
+  }
+]

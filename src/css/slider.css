@@ -1,0 +1,117 @@
+.slider-container {
+  position: relative;
+  width: 80%;
+  max-width: 80%; /* tamaño máximo */
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 20px 20px 20px 20px  ;
+  padding: 0% 0% 0% 0%; 
+
+} 
+.slider-container-2 {
+  position: relative;
+  width: 100%;
+  gap: 50px;
+  max-width: 100%; /* tamaño máximo */
+  padding: 10px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 0px;
+  height: 400px;
+  display: flex;
+  background-color: rgb(255, 255, 255);
+
+
+}
+
+
+.slider-container img {
+  padding: 3% 0% 0% 0%;
+  width: 360px;
+  height: 310px;
+  object-fit: cover;
+  transition: all 0.7s ease-in-out;
+  margin-left: 100px;
+  z-index: 0;
+}
+
+.slider-info h3
+{
+
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 4.5rem;
+  color: var(--text-dark);
+}
+.slider-info h2
+{
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+.slider-info p
+{
+  font-size: 20px;
+  font-weight: 200;
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+}
+/* Botones */
+.slider-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: var(--primary-color);
+  border: none;
+  padding: 10px 20px;
+  font-size: 24px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background 0.3s;
+  z-index: 1;
+}
+
+.slider-button:hover {
+  background: rgba(0,0,0,0.8);
+}
+
+.slider-button.prev {
+  left: 10px;
+}
+
+.slider-button.next {
+  right: 10px;
+}
+
+/* Indicadores (puntitos) */
+.slider-dots {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+}
+
+.slider-dots div {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: gray;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.slider-dots .active {
+  background: var(--primary-color);
+}
+
+.slider {
+  transition: opacity 0.5s ease-in-out;
+  opacity: 1;
+}
+
+.slider.fade {
+  opacity: 0;
+}

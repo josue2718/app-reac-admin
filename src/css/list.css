@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* x > x */
+
+a {
+	text-decoration: none;
+}
+
+li {
+	list-style: none;
+}
+/* colores */
+:root {
+    --poppins: 'Poppins', sans-serif;
+    --lato: 'Lato', sans-serif;
+
+    /* Amarillo - Naranjas */
+    --1: #474747; /* Amarillo cálido */
+    --2: #1A1A1A; /* Naranja oscuro */
+	--3: #333333; /* Gris oscuro suave */
+    /* Tonos claros para texto y fondo */
+    --5: #ffffff; /* Blanco puro */
+    --6: #eee; /* Crema suave, cálido */
+
+
+    --10: #1A1A1A; /* Naranja oscuro - editar */
+    --11: #E42018; /* Rojo intenso - eliminar */
+
+    /* Verde de contraste para estados activos */
+    --12: #27AE60; /* Verde más oscuro */
+
+}
+ 
+
+
+
+/* Tabla data product */
+.div-products-list {
+  display: flex;
+  justify-content: center; /* Centra horizontalmente */
+  align-items: center;     /* Centra verticalmente */
+  margin: auto;
+  border-radius: 20px;
+}
+
+.table-data-product {
+	display: flex;
+	flex-wrap: wrap;
+	grid-gap: 24px;
+	margin-top: 24px;
+	width: 100%;
+	color: var(--2);
+}
+.table-data-product > div {
+	border-radius: 20px;
+	background: var(--5);
+	padding: 24px;
+	overflow-x: auto;
+}
+.table-data-product .head {
+	display: flex;
+	align-items: center;
+	grid-gap: 16px;
+	margin-bottom: 24px;
+}
+.table-data-product .head h3 {
+	margin-right: auto;
+	font-size: 24px;
+	font-weight: 600;
+}
+.table-data-product .head .bx {
+	cursor: pointer;
+}
+
+
+
+.table-data-product .order {
+	flex-grow: 1;
+	flex-basis: 500px;
+}
+
+
+.table-data-product .order table {
+    width: 100%;
+    border-collapse: separate; /* Cambiar a separate para que respete el espacio */
+    border-spacing: 30px; /* Ajusta el valor para el espacio que quieras entre celdas */
+}
+
+.table-data-product .order table th {
+    padding-bottom: 12px;
+    font-size: 17px;
+    text-align: left;
+    border-bottom: 1px solid var(--text-dark); /* Línea pegada al contenido */
+
+}
+
+
+.table-data-product .order .head {
+  margin-bottom: 16px; /* margen fijo */
+  width: 6000px;        /* ancho fijo */
+  min-width: 900px;    /* evita que se reduzca */
+  max-width: 600px;    /* evita que se agrande */
+}
+
+.table-data-product .order .head label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;  /* margen fijo */
+  color: var(--2);
+  font-size: 16px;     /* tamaño fijo */
+}
+
+
+.table-data-product .order .head select.form-select {
+  width: 100%;
+  padding: 0.4rem 0.8rem;
+  font-size: 1rem;
+  border: 1.5px solid var(--text-dark);
+  border-radius: 6px;
+  background-color: var(--5);
+  transition: border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.table-data-product .order .head select.form-select:focus {
+  border-color: var(--10);
+  outline: none;
+  box-shadow: 0 0 5px var(--10);
+}
+
+.table-data-product .orderb .head select.form-select option[disabled] {
+  color: var(--10);;
+}
+
+
+.table-data-product .order table td {
+	padding: 1px 0;
+}
+.table-data-product .order table tr td:first-child {
+	display: flex;
+	align-items: center;
+	grid-gap: 12px;
+	padding-left: 6px;
+}
+.table-data-product .order table td img {
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+.table-data-product .order table tbody tr:hover {
+	background: var(--5);
+}
+.table-data-product .order table tr td .status {
+	font-size: 12px;
+	padding: 6px 16px;
+	color: var(--5);
+	border-radius: 20px;
+	font-weight: 700;
+}
+
+.table-data-product .order table tr td .status.activo {
+	background: var(--12);
+}
+.table-data-product .order table tr td .status.baja {
+	background: var(--11);
+}
+
+
+.table-data-product .todo {
+	flex-grow: 1;
+	flex-basis: 300px;
+}
+.table-data-product .todo .todo-list {
+	width: 100%;
+}
+.table-data-product .todo .todo-list li {
+	width: 100%;
+	margin-bottom: 16px;
+	background: var(--5);
+	border-radius: 10px;
+	padding: 14px 20px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.table-data-product .todo .todo-list li .bx {
+	cursor: pointer;
+}
+.table-data-product .todo .todo-list li.completed {
+	border-left: 10px solid var(--11);
+}
+.table-data-product .todo .todo-list li.not-completed {
+	border-left: 10px solid var(--1);
+}
+.table-data-product .todo .todo-list li:last-child {
+	margin-bottom: 0;
+}
+
+.table-data-product .order table tbody tr:hover {
+	background: var(--5);
+}
+
+/* Estilo base del botón */
+.table-data-product .order table tr td .btn {
+	font-size: 12px;
+	padding: 6px 18px;
+	color: var(--5);
+	border-radius: 20px;
+	font-weight: 600;
+	text-transform: uppercase;
+	border: none;
+	cursor: pointer;
+	transition: background 0.3s ease, transform 0.2s ease;
+	display: inline-block;
+}
+
+/* Efecto hover */
+.table-data-product .order table tr td .btn:hover {
+	transform: scale(1.05);
+	opacity: 0.9;
+}
+
+/* Botón Actualizar */
+.table-data-product .order table tr td .btn.update {
+	background: var(--text-dark);
+}
+
+/* Botón Actualizar */
+.table-data-product .order table tr td .btn.delete {
+	background: var(--11);
+}
+
+/* Tabla data */
+
+
+.form-input {
+  display: flex;
+  align-items: center;
+  max-width: 400px; /* Puedes ajustar el ancho */
+
+  border-radius: 20px;
+  overflow: hidden; /* Para que el botón quede dentro del borde redondeado */
+  box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+  border: 1px solid var(--text-dark);
+  background-color: var(--5);
+}
+
+.form-input input[type="search"] {
+  flex: 1;
+  border: none;
+  padding: 0px 20px;
+  font-size: 16px;
+  outline: none;
+  border-radius: 25px 0 0 25px; /* Solo esquinas izquierdas redondeadas */
+}
+
+.form-input .search-btn {
+  background-color: var(--text-dark); /* Verde, puedes cambiarlo */
+  border: none;
+  color: var(--5);
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 0 25px 25px 0; /* Solo esquinas derechas redondeadas */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.form-input .search-btn:hover {
+  background-color: var(--10);
+}
+
+/* Icono dentro del botón */
+.form-input .search-btn i {
+  pointer-events: none; /* Para que el clic pase al botón */
+}
