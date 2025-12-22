@@ -12,24 +12,28 @@
   --poppins: 'Poppins', sans-serif;
   --lato: 'Lato', sans-serif;
 
-  --primary-color: #d99c2b;       /* Naranja / salsa de hamburguesa */
-  --primary-color-dark: #B03A1A;  /* Naranja oscuro / grill */
-  --secondary-color: #FFD166;     /* Amarillo queso / mostaza */
-  --text-dark: #3E2C1C;           /* Marrón oscuro / pan tostado */
-  --white: #ffffff;
-  --max-width: 1200px;
-  --background-slider: #FCECD7;   /* Fondo crema claro */
+  /* Paleta azul elegante */
+  --primary-color: #0D1B2A;       /* colorBlueDark */
+  --primary-color-dark: #1B263B;  /* colorBlueDeep */
+  --secondary-color: #415A77;     /* colorBlueClassic */
+	--gold: #D4AF37;
 
-  /* Opcionales para hover/acciones */
-  --success: #27AE60;
-  /* Verde esmeralda para estados positivos */
-  --error: #E42018;
-  /* Rojo intenso para errores */
-  --warning: #FF8C00;
-  /* Naranja oscuro para advertencias */
-  --text: #000000;
-  /* Negro absoluto */
+  /* Azules suaves */
+  --blue-sky: #778DA9;            /* colorBlueSky */
+  --blue-light: #C9D6DF;          /* colorBlueLight */
+
+  /* Acento */
+  --accent-blue: #2A9D8F;         /* colorAccentBlue */
+
+  /* Estados */
+  --error-red: #FF0000;           /* colorErrorRed */
+
+  --text-dark: #000000;           /* colorBlack */
+  --white: #FFFFFF;               /* colorWhite */
+
+  --max-width: 1200px;
 }
+
 
 
 .toggle-container p 

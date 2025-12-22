@@ -9,10 +9,16 @@ function Load() {
   const [search, setSearch] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('');
   const [selectedActivo, setSelectedActivo] = useState('');
-
+  const apiUrl = import.meta.env.VITE_API_URL;
   useEffect(() => {
     setLoading(true);
-    fetch("../../app.json")
+     
+        fetch(`${apiUrl}/api/Restaurantes`, {
+          headers: {
+            Accept: "application/json",
+            "ngrok-skip-browser-warning": "true",
+          },
+        })
       .then((res) => res.json())
       .then((data) => {
         setProducts(data);

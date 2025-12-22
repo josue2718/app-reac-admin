@@ -2,7 +2,7 @@
 
 #content nav {
     height: 57px;
-    background: var(--text-dark);
+    background: var(--primary-color);
     padding: 0 24px;
     display: flex;
     align-items: center;
@@ -22,7 +22,7 @@
     bottom: -40px;
     left: 0;
     border-radius: 50%;
-    box-shadow: -20px -20px 0 var(--text-dark);
+    box-shadow: -20px -20px 0 var(--primary-color);
 }
 #content nav a {
     color: var(--5);

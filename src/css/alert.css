@@ -1,0 +1,56 @@
+.alert {
+  position: fixed;
+  top: 20px;
+  right: -300px; /* inicia fuera de pantalla */
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #ffffff;
+  z-index: 2000;
+
+  opacity: 0;
+  animation: slideIn 0.4s forwards, fadeOut 0.4s forwards 2.6s;
+}
+
+/* Animación de entrada */
+@keyframes slideIn {
+  from {
+    right: -300px;
+    opacity: 0;
+  }
+  to {
+    right: 20px;
+    opacity: 1;
+  }
+}
+
+/* Animación de salida */
+@keyframes fadeOut {
+  from {
+    right: 20px;
+    opacity: 1;
+  }
+  to {
+    right: -300px;
+    opacity: 0;
+  }
+}
+
+/* Tipos de alertas */
+.alert-success {
+  background: #28a745;
+}
+
+.alert-error {
+  background: #dc3545;
+}
+
+.alert-warning {
+  background: #ffc107;
+  color: #000;
+}
+
+.alert-info {
+  background: #17a2b8;
+}

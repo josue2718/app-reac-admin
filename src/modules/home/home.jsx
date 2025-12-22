@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import NAVbar from '../../components/nav.jsx';
 import Siderbar from '../../components/siderbar.jsx';
+import Maps from '../../components/mapa.jsx';
 import ProductList from '../../components/cards.jsx';
 import '../../css/style.css';
 
@@ -43,15 +44,6 @@ function Home() {
         <>
             <div id="toast" className="toast"></div>
 
-            <div id="confirmModal" className="modal">
-                <div className="modal-content">
-                    <p id="confirmMessage"></p>
-                    <div className="modal-buttons">
-                        <button id="confirmYes" className="btn active">Sí</button>
-                        <button id="confirmNo" className="btn inactive">No</button>
-                    </div>
-                </div>
-            </div>
 
             <Siderbar sidebarHidden={sidebarHidden} setSidebarHidden={setSidebarHidden} />
 
@@ -79,31 +71,7 @@ function Home() {
                             <h1>Envios</h1>
                         </div>
                     </div>
-                        <ul className="box-info">
-                            <li>
-                                <i className='bx bx-dish'></i>
-                                <span className="text"><p>Productos</p></span>
-                             
-                            </li>
-                            <li>
-                                <i className='bx bx-dish'></i>
-                                <span className="text"><p>Productos</p></span>
-                             
-                            </li>
-                            <li>
-                                <i className='bx bx-dish'></i>
-                                <span className="text"><p>Productos</p></span>
-                               
-                            </li>
-                            
-                        </ul>
-                          
-                        <div className="div-products">
-                          
-                        </div>
-                        <div className="div-principal">
-                          
-                        </div>
+                    <Maps />
                 </main>
             </section>
         </>

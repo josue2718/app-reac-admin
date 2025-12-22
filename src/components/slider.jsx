@@ -6,11 +6,16 @@ function slider() {
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(true);
   const [fade, setFade] = useState(false);
-
+  const apiUrl = import.meta.env.VITE_API_URL;
   // Obtener productos de la API
   useEffect(() => {
     setLoading(true);
-    fetch("../../app.json")
+     fetch(`${apiUrl}/api/Restaurantes`, {
+          headers: {
+            Accept: "application/json",
+            "ngrok-skip-browser-warning": "true",
+          },
+        })
       .then((res) => res.json())
       .then((data) => {
         setProducts(data);
@@ -64,15 +69,16 @@ function slider() {
         <div className={`slider ${fade ? "fade" : ""}`}>
           <div className='slider-container-2'>
             <img
-              src={products[currentIndex].image}
-              alt={products[currentIndex].title}
+              src={products[currentIndex].url_img}
+              alt={products[currentIndex].nombre}
             />
             {/* Info del producto */}
             <div className="slider-info">
-              <h2>{products[currentIndex].title}</h2>
-              <h3>{products[currentIndex].category}</h3>
-              <p>{products[currentIndex].description}</p>
-              <p className="price">${products[currentIndex].price}</p>
+              <h2>{products[currentIndex].nombre}</h2>
+              <h3>{products[currentIndex].id_categoria}</h3>
+              <p>{products[currentIndex].descripcion}</p>
+              <p className="price">{products[currentIndex].ubicacion}</p>
+              <p className="branch">{products[currentIndex].horario}</p>
             </div>
           </div>
         </div>

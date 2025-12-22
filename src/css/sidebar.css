@@ -6,7 +6,7 @@
 	left: 0;
 	width: 280px;
 	height: 100%;
-	background: var(--text-dark);
+	background: var(--primary-color);
 	z-index: 2000;
 	font-family: var(--lato);
 	transition: .3s ease;
@@ -41,7 +41,7 @@
 	height: 56px;
 	display: flex;
 	align-items: center;
-	color: var(--5);
+	color: var(--white);
 	position: sticky;
 	top: 0;
 	left: 0;
@@ -107,7 +107,7 @@
 #sidebar .side-menu li a {
 	width: 100%;
 	height: 100%;
-	background: var(--text-dark);
+	background: var(--primary-color);
 	display: flex;
 	align-items: center;
 	border-radius: 48px;

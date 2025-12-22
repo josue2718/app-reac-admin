@@ -11,28 +11,28 @@ function Cards({ products }) {
     return (
         <div className="cards_list">
             {products.map((p) => {
-                const isActive = p.active;
-                const buttonText = isActive ? "Agregar al carrito" : "No disponible";
+                const isActive = p.activo;
+                const buttonText = isActive ? "Disponible en la app" : "No disponible";
 
                 return (
                     <div key={p.id} className="card">
                         {/* Imagen de fondo */}
                         <div
                             className="card-header"
-                            style={{ backgroundImage: `url(${p.image})` }}
+                            style={{ backgroundImage: `url(${p.url_img})` }}
                         >
                             <div className="image-wrapper">
-                                <img src={p.image} alt={p.title} />
+                                <img src={p.url_img} alt={p.title} />
                             </div>
                         </div>
 
                         {/* Contenido */}
                         <div className="card-body">
-                            <h3>{p.title}</h3>
-                            <p>{p.description}</p>
-                            <p className="price">${p.price}</p>
-                            <p className="branch"> {p.rating.rate}</p>
-                            <p className="category">{p.category}</p>
+                            <h3>{p.nombre}</h3>
+                            <p>{p.descripcion}</p>
+                            <p className="price">{p.ciudad}</p>
+                            <p className="branch"> {p.horario}</p>
+                            <p className="category">{p.ubicacion}</p>
                             <br />
                             <button
                                 className={`btn ${isActive ? "active" : "inactive"}`}>

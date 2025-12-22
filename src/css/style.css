@@ -15,27 +15,33 @@ a {
 li {
 	list-style: none;
 }
-/* colores */
+/* Nueva paleta de colores en CSS */
 :root {
-    --poppins: 'Poppins', sans-serif;
-    --lato: 'Lato', sans-serif;
+  --poppins: 'Poppins', sans-serif;
+  --lato: 'Lato', sans-serif;
 
-  --primary-color: #d99c2b;       /* Naranja / salsa de hamburguesa */
-  --primary-color-dark: #B03A1A;  /* Naranja oscuro / grill */
-  --secondary-color: #FFD166;     /* Amarillo queso / mostaza */
-  --text-dark: #3E2C1C;           /* Marrón oscuro / pan tostado */
-  --white: #ffffff;
+  /* Paleta azul elegante */
+  --primary-color: #0D1B2A;       /* colorBlueDark */
+  --primary-color-dark: #1B263B;  /* colorBlueDeep */
+  --secondary-color: #415A77;     /* colorBlueClassic */
+	--gold: #D4AF37;
+
+  /* Azules suaves */
+  --blue-sky: #778DA9;            /* colorBlueSky */
+  --blue-light: #C9D6DF;          /* colorBlueLight */
+
+  /* Acento */
+  --accent-blue: #2A9D8F;         /* colorAccentBlue */
+
+  /* Estados */
+  --error-red: #FF0000;           /* colorErrorRed */
+
+  --text-dark: #000000;           /* colorBlack */
+  --white: #FFFFFF;               /* colorWhite */
+
   --max-width: 1200px;
-  --background-slider: #FCECD7;   /* Fondo crema claro */
-
-    --10: #1A1A1A; /* Naranja oscuro - editar */
-    --11: #E42018; /* Rojo intenso - eliminar */
-
-    /* Verde de contraste para estados activos */
-    --12: #27AE60; /* Verde más oscuro */
-
 }
- 
+
 
 html {
 	overflow-x: hidden;

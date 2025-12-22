@@ -13,7 +13,7 @@
   width: 100%;
   gap: 50px;
   max-width: 100%; /* tamaño máximo */
-  padding: 10px;
+  padding: 40px;
   margin: 0 auto;
   overflow: hidden;
   border-radius: 0px;
@@ -26,14 +26,15 @@
 
 
 .slider-container img {
-  padding: 3% 0% 0% 0%;
   width: 360px;
   height: 310px;
   object-fit: cover;
   transition: all 0.7s ease-in-out;
   margin-left: 100px;
   z-index: 0;
+  border-radius: 50px; /* 🔥 borde más suave */
 }
+
 
 .slider-info h3
 {
@@ -47,7 +48,7 @@
 {
   font-size: 2rem;
   font-weight: 700;
-  color: var(--primary-color);
+  color: var(--gold);
 }
 .slider-info p
 {

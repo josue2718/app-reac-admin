@@ -1,14 +1,30 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
 
 :root {
-  --primary-color: #d99c2b;       /* Naranja / salsa de hamburguesa */
-  --primary-color-dark: #B03A1A;  /* Naranja oscuro / grill */
-  --secondary-color: #cea456c4;     /* Amarillo queso / mostaza */
-  --text-dark: #3E2C1C;           /* Marrón oscuro / pan tostado */
-  --white: #ffffff;
+  --poppins: 'Poppins', sans-serif;
+  --lato: 'Lato', sans-serif;
+
+  /* Paleta azul elegante */
+  --primary-color: #0D1B2A;       /* colorBlueDark */
+  --primary-color-dark: #1B263B;  /* colorBlueDeep */
+  --secondary-color: #415A77;     /* colorBlueClassic */
+
+  /* Azules suaves */
+  --blue-sky: #778DA9;            /* colorBlueSky */
+  --blue-light: #C9D6DF;          /* colorBlueLight */
+
+  /* Acento */
+  --accent-blue: #2A9D8F;         /* colorAccentBlue */
+
+  /* Estados */
+  --error-red: #FF0000;           /* colorErrorRed */
+
+  --text-dark: #000000;           /* colorBlack */
+  --white: #FFFFFF;               /* colorWhite */
+
   --max-width: 1200px;
-  --background-slider: #FCECD7;   /* Fondo crema claro */
 }
+
 
 
 * {
@@ -43,7 +59,8 @@ body {
   z-index: 10000;
   display: flex;
   gap: 1rem;
-  background: var(--white);
+  color: var(--white);
+  background: var(--primary-color);
   padding: 1rem;
   height: 80px;
   box-shadow: var(--shadow);
@@ -61,7 +78,7 @@ body {
 }
 .options-navbar {
   width: 75%;
-  
+  color: var(--white);
   display: flex;
   justify-content: center;
   /* centra botones horizontalmente */
@@ -89,7 +106,7 @@ body {
 .options-navbar a {
   background: none;
   border: none;
-  color: var(--1);
+  color: var(--white);
   padding: 0 8px;
   position: relative;
   transition: color 0.3s ease;
@@ -97,7 +114,6 @@ body {
   font-size: 0.9rem;
   white-space: nowrap;
   font-weight: bold;
-  color: var(--primary-color);
 }
 
 .options-navbar a.active::after,

@@ -47,7 +47,7 @@
   display: flex;
   flex-direction: column;
   border-radius: 16px;
-  background: var(--secondary-color);
+  background: var(--primary-color-dark);
   overflow: hidden;
   border: none;
   box-shadow: 0 0 0px 0px var(--text);
@@ -109,14 +109,14 @@
 .div-products .card-body h3 {
   margin: 10px 0;
   font-size: 18px;
-  color: var(--text);
+  color: var(--gold);
   text-align: center;
   /* centrado */
 }
 
 .div-products .card-body p {
   font-size: 16px;
-  color: var(--1);
+  color: var(--white);
   text-align: center;
   /* centrado */
 }
@@ -136,7 +136,7 @@
 }
 
 .div-products .card-body .btn.inactive {
-  background: var(--primary-color-dark);
+  background: var(--secondary-color);
   color: var(--white);
   border: none;
   padding: 10px 16px;

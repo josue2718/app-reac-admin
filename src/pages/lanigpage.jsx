@@ -47,6 +47,9 @@ function Lanigpage() {
           <a href="#esp">ESPECIALIDADES</a>
           <a href="#INFO">INFO</a>
           <a href="#contact">CONTACT US</a>
+          <a href="/shop" className="btn-login">PRODUCTOS</a>
+          <a href="/admin" className="btn-login">LOGIN</a>
+          
         </div>
       </div>
 
@@ -64,7 +67,7 @@ function Lanigpage() {
             postres artesanales y vive momentos inolvidables en un ambiente acogedor.
           </p>
           <div className="header__btn">
-            <button>VISITANOS</button>
+            <a href="/admin"><button>EMPIEZA</button></a>
           </div>
         </div>
       </div>
